@@ -1,0 +1,30 @@
+body {
+    background-color: yellow; /* Fundo amarelo */
+    color: black; /* Letra preta para aparecer bem */
+    font-family: Arial; /* Fonte normal */
+    margin: 30px; /* Afastar o conteudo dos lados da tela */
+}
+
+/* Mudar o titulo principal */
+h1 {
+    text-align: center; /* Centralizar */
+    color: green; /* Titulo verde */
+}
+
+/* Mudar os subtitulos */
+h2 {
+    color: blue; /* Subtitulos azuis */
+    border: 2px solid black; /* Borda preta em volta do subtitulo */
+}
+
+/* Mudar os paragrafos */
+p {
+    font-size: 20px; /* Tamanho da letra */
+}
+
+/* Mudar a foto */
+img {
+    width: 400px; /* Largura da foto */
+    height: 300px; /* Altura da foto */
+    margin-left: 100px; /* Empurrar a foto um pouco para o lado */
+}
